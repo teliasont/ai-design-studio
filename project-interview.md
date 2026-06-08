@@ -121,7 +121,7 @@ Prompt engineering is real design work. The difference between a bad prompt and 
 ## Links and Workspace Materials
 
 - Live app: https://taste-analyzer.netlify.app
-- GitHub repo: https://github.com/teliasont/taste-analyzer 
+- GitHub repo for app: https://github.com/teliasont/taste-analyzer 
 - Milanote board: https://app.milanote.com/1Wi9N01iBa3KDK?p=2mVWYvnvGuG 
 - Sources: Kyle Chayka (Filterworld, The Age of Algorithmic Anxiety), Maggie Appleton (The Dark Forest and Generative AI), Adam Aleksic (Algospeak), Eugene Wei, multi-armed bandit algorithm research
 - Tools used: Claude, Claude Code, Google Gemini, NotebookLM, Anthropic API, VS Code, Live Server, GitHub, Netlify, Google Fonts
