@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taste Analyzer — AI+Design Final Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Bitter:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ── FIXED NAV ── -->
+  <nav>
+    <a href="#landing" class="nav-logo">Taste Analyzer</a>
+    <ul class="nav-links">
+      <li><a href="#question">The Question</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#tool">The Tool</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ════════════════════════════════════
+       ① LANDING
+       Blue background, inverted box system
+  ════════════════════════════════════ -->
+  <section id="landing">
+
+    <p class="landing-label">AI+Design &mdash; Final Project &mdash; 2026</p>
+
+    <div class="landing-hero-area">
+
+      <!-- tagline in black box, pink offset shadow behind it -->
+      <div class="landing-hero-wrap">
+        <div class="landing-hero-box">
+          <h1 class="landing-tagline">What connects<br>the songs<br>you love?</h1>
+        </div>
+      </div>
+
+      <!-- one-sentence summary in black inverted box -->
+      <div class="landing-summary">
+        <p>A web tool that pairs songs from a user-inputted list and uses AI-generated situational questions to help people understand what actually connects the music they value.</p>
+      </div>
+
+    </div>
+
+    <div class="landing-bottom">
+      <span class="landing-project-name">Taste Analyzer</span>
+      <a href="https://taste-analyzer.netlify.app" class="landing-link" target="_blank" rel="noopener">&rarr;&nbsp;taste-analyzer.netlify.app</a>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════
+       ② THE QUESTION
+       Black background
+  ════════════════════════════════════ -->
+  <section id="question">
+
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">The Question</h2>
+    </div>
+
+    <div class="question-inquiry-wrap">
+      <p class="question-inquiry">Where can AI be used to learn more about people's personal tastes and implement that knowledge in a way that is useful to the individual without flattening or homogenizing their unique interests?</p>
+    </div>
+
+    <div class="question-grid">
+
+      <div class="question-start-box">
+        <h3>Where It Started</h3>
+<p>A friend sent me a bias sorter &mdash; a tournament-bracket style ranker for an artist&rsquo;s full discography. When I was forced to pick between two songs, I found I liked some of them a lot more than I thought I did. Different songs had different things attached to them &mdash; memories, feelings, how much I actually listen to them versus how much I genuinely like them.</p>
+        <p class="question-pullout">I wanted to capture that conflict and the forced-choice aspect of it.</p>
+      </div>
+
+      <div class="question-why-box">
+        <h3>Why It Mattered</h3>
+        <p>The existing tools &mdash; stats.fm, Obscurify, Spotify Wrapped &mdash; mostly surface data about listening behavior. They tell you what your 49th most listened-to song is. They don&rsquo;t tell you why you listen the way you do, or what it means.</p>
+        <p>The question was whether AI could do something more useful than that &mdash; something that helps you understand yourself rather than just reflecting your behavior back at you.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════
+       ③ RESEARCH
+       Dark navy background
+  ════════════════════════════════════ -->
+  <section id="research">
+
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Research</h2>
+    </div>
+
+    <div class="research-finding-wrap">
+      <span class="research-finding-label">What I Found</span>
+      <p class="research-finding-text">Algorithms personalize at the individual level while homogenizing at a cultural scale. Both are true &mdash; just at different scales.</p>
+    </div>
+
+    <span class="research-sources-label">Sources</span>
+
+    <div class="research-sources">
+
+      <div class="source-card">
+        <p class="source-name">Multi-Armed Bandit Algorithm</p>
+        <p class="source-desc">Recommendation systems start with exploration &mdash; figuring out what you like &mdash; then shift to exploitation, pushing more of that at you. The mechanism behind why taste gets locked in over time.</p>
+      </div>
+
+      <div class="source-card">
+        <p class="source-name">Eugene Wei</p>
+        <p class="source-desc">TikTok moved away from social graphs toward interest graphs, making recommendations tailored to the individual rather than based on who you follow. Personalization operating at the individual level.</p>
+      </div>
+
+      <div class="source-card">
+        <p class="source-name">Kyle Chayka &mdash; Filterworld</p>
+        <p class="source-desc">Even if individual feeds feel personal, personalization at scale still homogenizes culture broadly. The argument operates at the cultural level, not the individual one.</p>
+      </div>
+
+      <div class="source-card">
+        <p class="source-name">Appleton &amp; Aleksic</p>
+        <p class="source-desc">The ouroboros: people make content, AI trains on it, AI generates new content, models train on that synthetic content, people see it and make more. A feedback loop increasingly detached from anything real.</p>
+      </div>
+
+    </div>
+
+    <div class="research-synthesis">
+      <span class="research-synthesis-label">How It Shaped the Project</span>
+      <p>The problem with recommendation systems isn&rsquo;t that they don&rsquo;t know you &mdash; it&rsquo;s that knowing you is in service of keeping you engaged, not helping you understand yourself. That distinction shaped the tool directly. No engagement metric, no feed, no recommendations pushed at you. It asks, reflects, and stops.</p>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════
+       ④ PROCESS
+       Blue-black background
+  ════════════════════════════════════ -->
+  <section id="process">
+
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Process</h2>
+    </div>
+
+    <div class="process-timeline">
+      <div class="timeline-item">
+        <span class="timeline-week">Weeks 6&ndash;8</span>
+        <span class="timeline-event">Research</span>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-week">Week 9</span>
+        <span class="timeline-event">Direction Chosen</span>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-week">Week 9+</span>
+        <span class="timeline-event">Build</span>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-week">Throughout</span>
+        <span class="timeline-event">Prompt Iteration</span>
+      </div>
+    </div>
+
+    <div class="process-prompt-section">
+
+      <h3 class="process-prompt-heading">Prompt Engineering</h3>
+      <p class="process-prompt-context">Ten versions of the question prompt. Three versions of the reflection prompt. Nine test sessions. The biggest shift was from philosophical, abstract questions to situational, physical ones.</p>
+
+      <div class="prompt-comparison">
+
+        <div class="prompt-box prompt-bad">
+          <span class="prompt-version">Early &mdash; abstract</span>
+          <p class="prompt-text">&ldquo;Which version of losing control do you find more honest?&rdquo;</p>
+        </div>
+
+        <div class="prompt-box prompt-good">
+          <span class="prompt-version">Later &mdash; situational</span>
+          <p class="prompt-text">&ldquo;Which do you play at mile three when the hard part is still ahead?&rdquo;</p>
+        </div>
+
+      </div>
+
+      <p class="process-insight">The reasoning field the AI writes to explain the connection between two songs determines the quality of the question. When the reasoning goes abstract and psychological, the question follows. Keeping the reasoning simple and specific pulled everything back toward what I was looking for.</p>
+
+    </div>
+
+    <div class="process-pivot">
+      <span class="process-pivot-label">What Failed</span>
+      <p>Claude Code replaced my carefully iterated prompt with a generic one when building the comparison screen. I didn&rsquo;t catch it until the fallback question started showing up in production. After that I maintained the prompts manually.</p>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════
+       ⑤ THE TOOL
+       Steel blue background
+  ════════════════════════════════════ -->
+  <section id="tool">
+
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title">The Tool</h2>
+    </div>
+
+    <div class="tool-intro">
+      <p>A working web tool. You put in a list of songs &mdash; at least six &mdash; that feel personally significant. The app pairs them. For each pair, the AI finds a connection between the two songs and writes a situational question based on that connection. You pick which song fits the moment. After all rounds, the AI writes a short reflection based on the pattern of your choices.</p>
+    </div>
+
+    <div class="tool-screenshots">
+
+      <div class="screenshot-item">
+        <img src="images/App_InputScreen.png" alt="Taste Analyzer input screen" class="screenshot-img">
+        <span class="screenshot-label">Input Screen</span>
+      </div>
+
+      <div class="screenshot-item">
+        <img src="images/App_Comparison.png" alt="Taste Analyzer comparison screen" class="screenshot-img">
+        <span class="screenshot-label">Comparison</span>
+      </div>
+
+      <div class="screenshot-item">
+        <img src="images/App_Results.png" alt="Taste Analyzer results screen" class="screenshot-img">
+        <span class="screenshot-label">Results</span>
+      </div>
+
+    </div>
+
+    <div class="tool-features-grid">
+      <div class="tool-feature">Input Validation</div>
+      <div class="tool-feature">Pairwise Comparison Engine</div>
+      <div class="tool-feature">Progress Bar</div>
+      <div class="tool-feature">See Reasoning Button</div>
+      <div class="tool-feature">Undo</div>
+      <div class="tool-feature">AI-Generated Reflection</div>
+      <div class="tool-feature">Hash Routing</div>
+      <div class="tool-feature">Serverless API Proxy</div>
+    </div>
+
+    <div class="tool-cta-wrap">
+      <a href="https://taste-analyzer.netlify.app" class="tool-cta" target="_blank" rel="noopener">&rarr;&nbsp;taste-analyzer.netlify.app</a>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════
+       ⑥ REFLECTION
+       Black background
+  ════════════════════════════════════ -->
+  <section id="reflection">
+
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <h2 class="section-title">Reflection</h2>
+    </div>
+
+    <div class="reflection-grid">
+
+      <div class="reflection-click">
+        <span class="reflection-click-label">Click Moment</span>
+        <p>Picking this as my final project. Before that I felt like I was floundering &mdash; too many directions, no real one. Once I committed, I could actually work.</p>
+      </div>
+
+      <div class="reflection-then">
+        <span class="reflection-box-label">Then</span>
+        <p>I went in thinking algorithms flatten taste. That seemed obvious &mdash; the feeds all look the same, the culture all sounds the same.</p>
+      </div>
+
+      <div class="reflection-now">
+        <span class="reflection-box-label">Now</span>
+        <p>Algorithms personalize at the individual level while homogenizing at a cultural scale. Those aren&rsquo;t the same thing, and figuring out the difference mattered for what I ended up building.</p>
+      </div>
+
+    </div>
+
+    <div class="reflection-next">
+      <p class="reflection-next-heading">What&rsquo;s Next</p>
+      <ul class="reflection-next-list">
+        <li>Prompt Refinement</li>
+        <li>Remove API Key Barrier</li>
+        <li>Spotify &amp; Library Import</li>
+        <li>Album Art on Comparison Screen</li>
+        <li>Round-Robin Mode</li>
+      </ul>
+    </div>
+
+  </section>
+
+
+</body>
+</html>
