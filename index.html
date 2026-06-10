@@ -34,23 +34,37 @@
 
     <div class="landing-hero-area">
 
-      <!-- tagline in black box, pink offset shadow behind it -->
-      <div class="landing-hero-wrap">
-        <div class="landing-hero-box">
-          <h1 class="landing-tagline">What connects<br>the songs<br>you love?</h1>
+      <div class="landing-left">
+        <!-- tagline in black box, pink offset shadow behind it -->
+        <div class="landing-hero-wrap">
+          <div class="landing-hero-box">
+            <h1 class="landing-tagline">What connects<br>the songs<br>you love?</h1>
+          </div>
         </div>
+
+        <!-- subline + chevron — anchor link to #question -->
+        <a href="#question" class="landing-cta-anchor">
+          <span class="landing-cta-subline">Let&rsquo;s find out</span>
+          <span class="landing-cta-chevron">&#8744;</span>
+        </a>
       </div>
 
-      <!-- one-sentence summary in black inverted box -->
-      <div class="landing-summary">
-        <p>A web tool that pairs songs from a user-inputted list and uses AI-generated situational questions to help people understand what actually connects the music they value.</p>
-      </div>
+      <!-- right half: open blue canvas — intentionally empty -->
 
     </div>
 
     <div class="landing-bottom">
       <span class="landing-project-name">Taste Analyzer</span>
       <a href="https://taste-analyzer.netlify.app" class="landing-link" target="_blank" rel="noopener">&rarr;&nbsp;taste-analyzer.netlify.app</a>
+      <div class="landing-meta">
+        <span class="landing-meta-item">Tayla E.</span>
+        <span class="landing-meta-sep">&mdash;</span>
+        <span class="landing-meta-item">AI+Design 2026</span>
+        <span class="landing-meta-sep">&mdash;</span>
+        <a href="https://github.com/teliasont/taste-analyzer" class="landing-meta-link" target="_blank" rel="noopener">GitHub Repo</a>
+        <span class="landing-meta-sep">&mdash;</span>
+        <a href="https://app.milanote.com/1Wi9N01iBa3KDK?p=2mVWYvnvGuG" class="landing-meta-link" target="_blank" rel="noopener">Milanote Board</a>
+      </div>
     </div>
 
   </section>
@@ -67,6 +81,10 @@
       <h2 class="section-title">The Question</h2>
     </div>
 
+    <div class="question-summary-box">
+      <p>A web tool that pairs songs from a user-inputted list and uses AI-generated situational questions to help people understand what actually connects the music they value.</p>
+    </div>
+
     <div class="question-inquiry-wrap">
       <p class="question-inquiry">Where can AI be used to learn more about people's personal tastes and implement that knowledge in a way that is useful to the individual without flattening or homogenizing their unique interests?</p>
     </div>
@@ -75,14 +93,15 @@
 
       <div class="question-start-box">
         <h3>Where It Started</h3>
-<p>A friend sent me a bias sorter &mdash; a tournament-bracket style ranker for an artist&rsquo;s full discography. When I was forced to pick between two songs, I found I liked some of them a lot more than I thought I did. Different songs had different things attached to them &mdash; memories, feelings, how much I actually listen to them versus how much I genuinely like them.</p>
+        <p>A friend sent me a bias sorter &mdash; a tournament-bracket style ranker for an artist&rsquo;s full discography. When I was forced to pick between two songs, I found I liked some of them a lot more than I thought I did. Different songs had different things attached to them &mdash; memories, feelings, how much I actually listen to them versus how much I genuinely like them.</p>
+        <p>I also just wanted to walk away with a real product &mdash; something you could actually use, not just a research paper or a presentation.</p>
         <p class="question-pullout">I wanted to capture that conflict and the forced-choice aspect of it.</p>
       </div>
 
       <div class="question-why-box">
         <h3>Why It Mattered</h3>
-        <p>The existing tools &mdash; stats.fm, Obscurify, Spotify Wrapped &mdash; mostly surface data about listening behavior. They tell you what your 49th most listened-to song is. They don&rsquo;t tell you why you listen the way you do, or what it means.</p>
-        <p>The question was whether AI could do something more useful than that &mdash; something that helps you understand yourself rather than just reflecting your behavior back at you.</p>
+        <p>The existing tools (stats.fm, Obscurify, Spotify Wrapped, etc.) mostly surface data about listening behavior. They tell you what your 49th most listened-to song is or rate the popularity of your music. They don&rsquo;t tell you why you listen the way you do, or what it means.</p>
+        <p>The question was whether AI could do something more useful than that.</p>
       </div>
 
     </div>
@@ -111,25 +130,46 @@
     <div class="research-sources">
 
       <div class="source-card">
-        <p class="source-name">Multi-Armed Bandit Algorithm</p>
+        <p class="source-name">Multi-Armed Bandit Algorithm Research</p>
         <p class="source-desc">Recommendation systems start with exploration &mdash; figuring out what you like &mdash; then shift to exploitation, pushing more of that at you. The mechanism behind why taste gets locked in over time.</p>
       </div>
 
       <div class="source-card">
-        <p class="source-name">Eugene Wei</p>
+        <p class="source-name">Eugene Wei &mdash; TikTok and the Sorting Hat</p>
         <p class="source-desc">TikTok moved away from social graphs toward interest graphs, making recommendations tailored to the individual rather than based on who you follow. Personalization operating at the individual level.</p>
       </div>
 
       <div class="source-card">
-        <p class="source-name">Kyle Chayka &mdash; Filterworld</p>
+        <p class="source-name">Kyle Chayka &mdash; Filterworld &amp; The Age of Algorithmic Anxiety</p>
         <p class="source-desc">Even if individual feeds feel personal, personalization at scale still homogenizes culture broadly. The argument operates at the cultural level, not the individual one.</p>
       </div>
 
       <div class="source-card">
-        <p class="source-name">Appleton &amp; Aleksic</p>
+        <p class="source-name">Maggie Appleton &amp; Adam Aleksic &mdash; The Dark Forest and Generative AI / Algospeak</p>
         <p class="source-desc">The ouroboros: people make content, AI trains on it, AI generates new content, models train on that synthetic content, people see it and make more. A feedback loop increasingly detached from anything real.</p>
       </div>
 
+    </div>
+
+    <p class="research-scope-note">Four sources featured above &mdash; seven total. Full research map: <a href="https://app.milanote.com/1Wi9N01iBa3KDK?p=2mVWYvnvGuG" target="_blank" rel="noopener">Milanote board &rarr;</a></p>
+
+    <!-- position change: going in vs. what I found -->
+    <div class="research-position-change">
+      <div class="rpc-col rpc-before">
+        <span class="rpc-label">Going In</span>
+        <p>I assumed algorithms flatten taste and culture.</p>
+      </div>
+      <div class="rpc-arrow">&rarr;</div>
+      <div class="rpc-col rpc-after">
+        <span class="rpc-label">What I Found</span>
+        <p>Algorithms aren&rsquo;t pushing you toward the majority. They&rsquo;re pushing you deeper into your own niche, because that&rsquo;s what keeps you on the platform. Your taste isn&rsquo;t being flattened &mdash; it&rsquo;s being reflected back at you and then reinforced. Both things are true, just at different scales.</p>
+      </div>
+    </div>
+
+    <!-- source verification method -->
+    <div class="research-verification">
+      <span class="research-verification-label">How I Verified</span>
+      <p>I used NotebookLM to create condensed reports and slide decks of each source as a starting point. But I usually ended up reading through parts of the original source after &mdash; I wanted to make sure what I was working with was actually in there, not just an AI interpretation of it.</p>
     </div>
 
     <div class="research-synthesis">
@@ -170,10 +210,29 @@
       </div>
     </div>
 
+    <div class="process-direction">
+      <p>Two reasons it felt right: I could actually finish it in the time I had left, and I was genuinely interested in it. Both mattered.</p>
+    </div>
+
+    <!-- tools used across the project -->
+    <div class="process-tools">
+      <span class="process-tools-label">Tools Used</span>
+      <div class="process-tools-list">
+        <span class="process-tool">Claude</span>
+        <span class="process-tool">Claude Code</span>
+        <span class="process-tool">Google Gemini</span>
+        <span class="process-tool">NotebookLM</span>
+        <span class="process-tool">Anthropic API</span>
+        <span class="process-tool">VS Code</span>
+        <span class="process-tool">GitHub</span>
+        <span class="process-tool">Netlify</span>
+      </div>
+    </div>
+
     <div class="process-prompt-section">
 
       <h3 class="process-prompt-heading">Prompt Engineering</h3>
-      <p class="process-prompt-context">Ten versions of the question prompt. Three versions of the reflection prompt. Nine test sessions. The biggest shift was from philosophical, abstract questions to situational, physical ones.</p>
+      <p class="process-prompt-context">Ten versions of the question prompt. Three versions of the reflection prompt. Nine test sessions. The biggest shift was from philosophical, abstract questions to situational, physical ones. I also had to ban specific situations that kept repeating &mdash; leaving somewhere, sitting in a parked car, waiting outside a door &mdash; and explicitly tell the model that positive, high-energy situations were allowed, since every early output was a downer.</p>
 
       <div class="prompt-comparison">
 
@@ -190,6 +249,8 @@
       </div>
 
       <p class="process-insight">The reasoning field the AI writes to explain the connection between two songs determines the quality of the question. When the reasoning goes abstract and psychological, the question follows. Keeping the reasoning simple and specific pulled everything back toward what I was looking for.</p>
+
+      <p class="process-ai-role">Claude Code handled the technical parts I didn&rsquo;t have experience with &mdash; API calls, state management, serverless proxy &mdash; but every call about what the questions should feel like was mine.</p>
 
     </div>
 
@@ -213,7 +274,7 @@
     </div>
 
     <div class="tool-intro">
-      <p>A working web tool. You put in a list of songs &mdash; at least six &mdash; that feel personally significant. The app pairs them. For each pair, the AI finds a connection between the two songs and writes a situational question based on that connection. You pick which song fits the moment. After all rounds, the AI writes a short reflection based on the pattern of your choices.</p>
+      <p>A working web tool. You put in a list of songs &mdash; at least six &mdash; that feel personally significant. The app pairs them. For each pair, the AI finds a connection between the two songs and writes a situational question based on that connection. You pick which song fits the moment. After all rounds, the AI writes a short reflection based on the pattern of your choices &mdash; naming actual sonic qualities and drawing a conclusion about how you listen.</p>
     </div>
 
     <div class="tool-screenshots">
@@ -235,6 +296,7 @@
 
     </div>
 
+    <span class="tool-features-label">What&rsquo;s Built In</span>
     <div class="tool-features-grid">
       <div class="tool-feature">Input Validation</div>
       <div class="tool-feature">Pairwise Comparison Engine</div>
@@ -244,6 +306,31 @@
       <div class="tool-feature">AI-Generated Reflection</div>
       <div class="tool-feature">Hash Routing</div>
       <div class="tool-feature">Serverless API Proxy</div>
+    </div>
+
+    <!-- authorship and synthesis: strongest, limitations, rejected -->
+    <div class="tool-authorship">
+
+      <div class="tool-authorship-grid">
+        <div class="tool-strongest">
+          <span class="tool-auth-label">What&rsquo;s Strongest</span>
+          <p>The questions and the reflection. The question prompt took the most work &mdash; I knew what wrong sounded like and kept iterating until the outputs matched what I had in my head. The reflection does something the existing tools don&rsquo;t: it names the specific thing that connects your choices in language that actually means something.</p>
+        </div>
+        <div class="tool-limitations">
+          <span class="tool-auth-label">Honest Limitations</span>
+          <p>The tool leans more toward making connections between songs than helping people explain or explore their taste more broadly. It&rsquo;s also limited to users who have an Anthropic API key, which is a real barrier for anyone who doesn&rsquo;t have one set up.</p>
+        </div>
+      </div>
+
+      <div class="tool-rejected">
+        <span class="tool-auth-label">What I Rejected and Why</span>
+        <ul class="tool-rejected-list">
+          <li><strong>Ranked output</strong> &mdash; ranking implies false precision. A song that beats one other song doesn&rsquo;t definitively outrank a song it never faced.</li>
+          <li><strong>Album art (v1)</strong> &mdash; the API integration added scope I didn&rsquo;t have time for.</li>
+          <li><strong>Spotify import</strong> &mdash; same reason, and manual input is more intentional. You curate what goes in rather than dumping your entire listening history.</li>
+        </ul>
+      </div>
+
     </div>
 
     <div class="tool-cta-wrap">
@@ -273,7 +360,7 @@
 
       <div class="reflection-then">
         <span class="reflection-box-label">Then</span>
-        <p>I went in thinking algorithms flatten taste. That seemed obvious &mdash; the feeds all look the same, the culture all sounds the same.</p>
+        <p>Initially, I thought research would argue that algorithms push people towards the content of the majority, "flattening" taste.</p>
       </div>
 
       <div class="reflection-now">
@@ -281,6 +368,21 @@
         <p>Algorithms personalize at the individual level while homogenizing at a cultural scale. Those aren&rsquo;t the same thing, and figuring out the difference mattered for what I ended up building.</p>
       </div>
 
+    </div>
+
+    <div class="reflection-learned">
+      <span class="reflection-learned-label">What I Learned</span>
+      <div class="reflection-learned-grid">
+        <div class="reflection-learn-item rl-1">
+          <p>AI is useful. It mostly depends on how you use it. The problem with most recommendation systems isn&rsquo;t the technology &mdash; it&rsquo;s what the technology is optimized to do. My tool uses the same AI toward a different end.</p>
+        </div>
+        <div class="reflection-learn-item rl-2">
+          <p>Prompt engineering is real design work. The difference between a bad prompt and a good one isn&rsquo;t technical. It&rsquo;s knowing what you want the output to feel like and being able to say why a given output falls short.</p>
+        </div>
+        <div class="reflection-learn-item rl-3">
+          <p>My inquiry question didn&rsquo;t change, but my position on it did. I moved from &ldquo;algorithms flatten taste&rdquo; to something more specific: they personalize at the individual level while homogenizing at a cultural scale. Those aren&rsquo;t the same thing.</p>
+        </div>
+      </div>
     </div>
 
     <div class="reflection-next">
