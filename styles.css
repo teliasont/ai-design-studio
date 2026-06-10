@@ -309,13 +309,13 @@ section {
   color: var(--pink);
 }
 
-/* meta line — flush against right viewport edge, rotated 90deg CW (reads bottom to top) */
+/* meta line — vertical strip flush on right edge, reads bottom to top */
 .landing-meta {
   position: absolute;
   right: 0;
   top: 50%;
-  transform: translateY(-50%) rotate(90deg);
-  transform-origin: right center;
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
   white-space: nowrap;
   display: flex;
   align-items: center;
@@ -453,14 +453,13 @@ section {
   padding-bottom: 1rem !important;
 }
 
-/* full-width card: black header strip, blue body, text right-anchored */
+/* content-width card: black header strip, blue body, fits to paragraph */
 .question-position-note {
   background: var(--blue);
   border: 8px solid var(--black);
-  border-left: none;
-  border-right: none;
   overflow: hidden;
   margin: 0 var(--side) 3rem;
+  width: 75%;
 }
 
 .question-position-label {
@@ -480,9 +479,7 @@ section {
   font-size: 1rem;
   line-height: 1.8;
   color: var(--black);
-  max-width: 640px;
-  margin-left: auto;
-  padding: 2rem 2rem 2rem 2rem;
+  padding: 2rem;
 }
 
 
@@ -532,10 +529,10 @@ section {
   display: block;
 }
 
-/* staggered 2-column grid */
+/* 6-column asymmetric grid: row 1 = 2+4, row 2 = 4+2 */
 .research-sources {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(6, 1fr);
   padding: 0 var(--side);
   gap: 2rem;
   align-items: start;
@@ -547,18 +544,11 @@ section {
   border: 8px solid var(--black);
 }
 
-/* stagger: even cards offset down */
-.source-card:nth-child(even) { margin-top: 2rem; }
-
-/* short/long alternation: card 2 and 3 are "tall" cards */
-.source-card:nth-child(2),
-.source-card:nth-child(3) { padding-bottom: 2.5rem; }
-
-/* per-card color fills */
-.source-card:nth-child(1) { background: var(--teal); }
-.source-card:nth-child(2) { background: var(--yg); }
-.source-card:nth-child(3) { background: var(--pink); }
-.source-card:nth-child(4) { background: var(--green); }
+/* per-card column spans and color fills */
+.source-card:nth-child(1) { grid-column: span 2; background: var(--teal); }
+.source-card:nth-child(2) { grid-column: span 4; background: var(--yg); }
+.source-card:nth-child(3) { grid-column: span 4; background: var(--pink); }
+.source-card:nth-child(4) { grid-column: span 2; background: var(--green); }
 
 /* black header strip bleeds to card edge */
 .source-name {
@@ -1187,9 +1177,9 @@ section {
 }
 
 /* negative diagonal staircase: left=lowest, middle=center, right=highest */
-.rl-1 { background: var(--green); margin-top: 6rem; }
+.rl-1 { background: var(--green); }
 .rl-2 { background: var(--teal); margin-top: 3rem; }
-.rl-3 { background: var(--steel); }
+.rl-3 { background: var(--steel); margin-top: 6rem; }
 
 .reflection-learn-item p {
   font-family: 'Bitter', serif;
@@ -1302,7 +1292,10 @@ footer {
   .research-finding-wrap { padding: 2.5rem 1.2rem 2rem; }
   .research-sources-label { padding: 1.5rem 1.2rem 0.8rem; }
   .research-sources { grid-template-columns: 1fr; padding: 0 1.2rem; }
-  .source-card:nth-child(even) { margin-top: 0; }
+  .source-card:nth-child(1),
+  .source-card:nth-child(2),
+  .source-card:nth-child(3),
+  .source-card:nth-child(4) { grid-column: span 1; }
   .research-bottom { padding: 2rem 1.2rem 3rem; }
   .research-verification,
   .research-synthesis { width: 100%; margin-left: 0; }
@@ -1362,7 +1355,7 @@ footer {
     gap: 1rem;
   }
   /* reset staircase offsets on mobile */
-  .rl-1, .rl-2 { margin-top: 0; }
+  .rl-1, .rl-2, .rl-3 { margin-top: 0; }
   .reflection-next { padding: 0.5rem 1.2rem 2.5rem; }
 
   .section-header { padding: 0.9rem 1.2rem; }
