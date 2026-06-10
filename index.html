@@ -24,7 +24,22 @@
       </ul>
       <a href="https://taste-analyzer.netlify.app" class="nav-try-cta" target="_blank" rel="noopener">Try Now &rarr;</a>
     </div>
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
+
+  <!-- Mobile dropdown menu — toggled by hamburger -->
+  <div class="nav-mobile-menu" id="nav-mobile-menu">
+    <ul class="nav-mobile-links">
+      <li><a href="#question">The Question</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#tool">The Tool</a></li>
+      <li><a href="#reflection">Reflection</a></li>
+    </ul>
+    <a href="https://taste-analyzer.netlify.app" class="nav-try-cta" target="_blank" rel="noopener">Try Now &rarr;</a>
+  </div>
 
 
   <!-- ════════════════════════════════════
@@ -103,6 +118,7 @@
     </div>
 
     <div class="question-position-note">
+      <span class="question-position-label">What I Found</span>
       <p>I went in assuming algorithms flatten taste. What I found was more specific &mdash; algorithms aren&rsquo;t pushing you toward the majority, they&rsquo;re pushing you deeper into your own niche because that&rsquo;s what keeps you on the platform. Both things are true, just at different scales.</p>
     </div>
 
@@ -240,13 +256,13 @@
           <span class="prompt-version">Later &mdash; situational</span>
           <p class="prompt-text">&ldquo;Which do you play when you cross the finish line after the race you trained six months for?&rdquo;</p>
         </div>
+
+        <div class="process-pivot">
+          <span class="process-pivot-label">What Failed</span>
+          <p>Two things kept going wrong no matter how many constraints I added. First, the question prompt kept drifting toward melancholy &mdash; parked cars, waiting outside doors, leaving somewhere. Nine test sessions and it kept coming back. I had to ban specific situations explicitly and tell the model positive situations were allowed. Second, the reflection prompt kept slipping into literary abstract language &mdash; &ldquo;sit with discomfort,&rdquo; &ldquo;keep honest company&rdquo; &mdash; despite explicit bans. I had to keep adding phrases to a growing list of what not to say.</p>
+        </div>
       </div>
 
-    </div>
-
-    <div class="process-pivot">
-      <span class="process-pivot-label">What Failed</span>
-      <p>Two things kept going wrong no matter how many constraints I added. First, the question prompt kept drifting toward melancholy &mdash; parked cars, waiting outside doors, leaving somewhere. Nine test sessions and it kept coming back. I had to ban specific situations explicitly and tell the model positive situations were allowed. Second, the reflection prompt kept slipping into literary abstract language &mdash; &ldquo;sit with discomfort,&rdquo; &ldquo;keep honest company&rdquo; &mdash; despite explicit bans. I had to keep adding phrases to a growing list of what not to say.</p>
     </div>
 
   </section>
@@ -385,6 +401,24 @@
     <p class="footer-text">&copy; 2026 Tayla E. &mdash; AI+Design Studio &mdash; Built with Claude Code</p>
   </footer>
 
+
+  <script>
+    (function () {
+      var btn  = document.getElementById('nav-hamburger');
+      var menu = document.getElementById('nav-mobile-menu');
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('is-open');
+      });
+      menu.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          btn.setAttribute('aria-expanded', 'false');
+          menu.classList.remove('is-open');
+        });
+      });
+    })();
+  </script>
 
 </body>
 </html>

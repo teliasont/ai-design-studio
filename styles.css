@@ -106,6 +106,71 @@ nav {
   color: var(--pink);
 }
 
+/* hamburger button — hidden on desktop, visible on mobile */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  margin-left: auto;
+}
+
+.nav-hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+  transition: opacity 0.15s;
+}
+
+/* mobile dropdown — hidden until .is-open added by JS */
+.nav-mobile-menu {
+  display: none;
+  position: fixed;
+  top: var(--nav-h);
+  left: 0;
+  right: 0;
+  background: var(--black);
+  border-left: 5px solid var(--pink);
+  border-bottom: 5px solid var(--pink);
+  z-index: 998;
+  padding: 1.5rem 2rem;
+  transform: translateY(-8px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.nav-mobile-menu.is-open {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-mobile-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 1.4rem;
+}
+
+.nav-mobile-links a {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.nav-mobile-links a:hover { color: var(--pink); }
+
 
 /* ════════════════════════════════
    SECTION BASE
@@ -158,6 +223,7 @@ section {
   display: flex;
   flex-direction: column;
   position: relative;
+  overflow: hidden;
 }
 
 .landing-label {
@@ -243,13 +309,13 @@ section {
   color: var(--pink);
 }
 
-/* meta line — absolute on right edge, rotated 90deg CW (reads bottom to top) */
+/* meta line — flush against right viewport edge, rotated 90deg CW (reads bottom to top) */
 .landing-meta {
   position: absolute;
-  right: 2rem;
+  right: 0;
   top: 50%;
   transform: translateY(-50%) rotate(90deg);
-  transform-origin: center center;
+  transform-origin: right center;
   white-space: nowrap;
   display: flex;
   align-items: center;
@@ -292,7 +358,7 @@ section {
 ════════════════════════════════ */
 
 #question {
-  background: var(--black);
+  background: var(--navy);
   display: flex;
   flex-direction: column;
 }
@@ -387,11 +453,26 @@ section {
   padding-bottom: 1rem !important;
 }
 
-/* combined insight note — full width, text offset right */
+/* full-width card: black header strip, blue body, text right-anchored */
 .question-position-note {
   background: var(--blue);
-  border-top: 8px solid var(--black);
-  padding: 3rem var(--side);
+  border: 8px solid var(--black);
+  border-left: none;
+  border-right: none;
+  overflow: hidden;
+  margin: 0 var(--side) 3rem;
+}
+
+.question-position-label {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: var(--black);
+  color: var(--pink);
+  padding: 0.65rem 2rem;
 }
 
 .question-position-note p {
@@ -401,6 +482,7 @@ section {
   color: var(--black);
   max-width: 640px;
   margin-left: auto;
+  padding: 2rem 2rem 2rem 2rem;
 }
 
 
@@ -465,8 +547,12 @@ section {
   border: 8px solid var(--black);
 }
 
-/* alternating vertical offset for staggered effect */
+/* stagger: even cards offset down */
 .source-card:nth-child(even) { margin-top: 2rem; }
+
+/* short/long alternation: card 2 and 3 are "tall" cards */
+.source-card:nth-child(2),
+.source-card:nth-child(3) { padding-bottom: 2.5rem; }
 
 /* per-card color fills */
 .source-card:nth-child(1) { background: var(--teal); }
@@ -519,48 +605,58 @@ section {
   padding: 3rem var(--side) 4rem;
 }
 
+/* card system: teal fill, black header strip */
 .research-verification {
   width: 55%;
   margin-bottom: 2.5rem;
-  background: rgba(255,255,255,0.05);
-  border: 8px solid rgba(255,255,255,0.12);
-  padding: 1.8rem 2rem;
+  background: var(--teal);
+  border: 8px solid var(--black);
+  padding: 0;
+  overflow: hidden;
 }
 
 .research-verification-label {
   display: block;
-  font-family: 'DM Mono', monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.16em;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.5);
-  margin-bottom: 0.8rem;
+  background: var(--black);
+  color: var(--white);
+  padding: 0.65rem 2rem;
+  margin-bottom: 0;
 }
 
 .research-verification p {
   font-family: 'Bitter', serif;
   font-size: 1rem;
   line-height: 1.7;
-  color: rgba(255,255,255,0.75);
+  color: var(--black);
+  padding: 1.5rem 2rem;
 }
 
-/* pink fill, right-offset */
+/* card system: pink fill, black header strip, right-offset */
 .research-synthesis {
   width: 55%;
   margin-left: auto;
   background: var(--pink);
   border: 8px solid var(--black);
-  padding: 1.8rem 2rem;
+  padding: 0;
+  overflow: hidden;
 }
 
 .research-synthesis-label {
   display: block;
-  font-family: 'DM Mono', monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.16em;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.6);
-  margin-bottom: 0.8rem;
+  background: var(--black);
+  color: var(--white);
+  padding: 0.65rem 2rem;
+  margin-bottom: 0;
 }
 
 .research-synthesis p {
@@ -568,6 +664,7 @@ section {
   font-size: 1rem;
   line-height: 1.72;
   color: var(--white);
+  padding: 1.5rem 2rem;
 }
 
 
@@ -726,8 +823,12 @@ section {
   padding: 1rem 1.2rem;
 }
 
-.prompt-bad               { border-color: rgba(255,255,255,0.12); }
-.prompt-bad .prompt-text  { color: rgba(255,255,255,0.45); }
+/* Early prompt — yg fill, dark text */
+.prompt-bad { background: var(--yg); border-color: var(--black); }
+.prompt-bad .prompt-version { background: var(--black); color: rgba(255,255,255,0.55); }
+.prompt-bad .prompt-text  { color: var(--black); }
+
+/* Later prompt — dark fill, yg border, white text */
 .prompt-good              { border-color: var(--yg); border-width: 8px; }
 .prompt-good .prompt-text { color: var(--white); }
 
@@ -749,22 +850,23 @@ section {
   border-top: 5px solid rgba(255,255,255,0.07);
 }
 
-/* "What Failed" — pink fill, right-offset note block, ~1/3 width */
+/* "What Failed" — card treatment, sits in the right column below prompt boxes */
 .process-pivot {
   background: var(--pink);
-  padding: 2rem;
-  margin: 0 var(--side) 3rem auto;
-  width: clamp(280px, 38%, 460px);
+  border: 8px solid var(--black);
+  overflow: hidden;
 }
 
 .process-pivot-label {
   display: block;
-  font-family: 'DM Mono', monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.16em;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
+  background: var(--black);
   color: rgba(255,255,255,0.7);
-  margin-bottom: 0.8rem;
+  padding: 0.65rem 1.2rem;
 }
 
 .process-pivot p {
@@ -772,6 +874,7 @@ section {
   font-size: 1rem;
   line-height: 1.7;
   color: var(--white);
+  padding: 1rem 1.2rem;
 }
 
 
@@ -1083,14 +1186,9 @@ section {
   border: 8px solid var(--black);
 }
 
-/* cascading: middle card drops down by ~half a card height */
-.reflection-learn-item:nth-child(2) {
-  margin-top: 3rem;
-}
-
-/* left to right: green → teal → steel blue — dark text on first two, white on third */
-.rl-1 { background: var(--green); }
-.rl-2 { background: var(--teal); }
+/* negative diagonal staircase: left=lowest, middle=center, right=highest */
+.rl-1 { background: var(--green); margin-top: 6rem; }
+.rl-2 { background: var(--teal); margin-top: 3rem; }
 .rl-3 { background: var(--steel); }
 
 .reflection-learn-item p {
@@ -1165,17 +1263,18 @@ footer {
   :root { --side: 1.2rem; }
 
   nav {
-    padding: 0.7rem 1.2rem;
-    height: auto;
-    flex-wrap: wrap;
-    gap: 0.5rem;
+    padding: 0 1.2rem;
+    height: var(--nav-h);
+    flex-wrap: nowrap;
   }
 
-  .nav-right { gap: 1rem; flex-wrap: wrap; }
-  .nav-links { gap: 1rem; flex-wrap: wrap; }
+  /* hide desktop links, show hamburger */
+  .nav-right { display: none; }
+  .nav-hamburger { display: flex; }
+  .nav-mobile-menu { display: block; }
 
-  html { scroll-padding-top: 80px; }
-  section { padding-top: 80px; }
+  html { scroll-padding-top: var(--nav-h); }
+  section { padding-top: var(--nav-h); }
 
   /* ① Landing */
   .landing-label { padding: 1.5rem 1.2rem 0; }
@@ -1186,14 +1285,8 @@ footer {
     padding: 3vh 1.2rem 2vh;
   }
 
-  .landing-meta {
-    position: static;
-    transform: none;
-    writing-mode: horizontal-tb;
-    flex-wrap: wrap;
-    padding: 0 1.2rem 2rem;
-    margin-top: 1rem;
-  }
+  /* hide rotated meta on mobile — not readable at that size */
+  .landing-meta { display: none; }
 
   /* ② Question */
   .question-inquiry-wrap { padding: 2.5rem 1.2rem 2rem; }
@@ -1202,8 +1295,8 @@ footer {
     padding: 2rem 1.2rem;
     gap: 1.5rem;
   }
-  .question-position-note { padding: 2rem 1.2rem; }
-  .question-position-note p { margin-left: 0; }
+  .question-position-note { margin: 0 1.2rem 2rem; }
+  .question-position-note p { margin-left: 0; padding: 1.2rem; }
 
   /* ③ Research */
   .research-finding-wrap { padding: 2.5rem 1.2rem 2rem; }
@@ -1230,7 +1323,7 @@ footer {
     padding: 2rem 1.2rem;
     gap: 2rem;
   }
-  .process-pivot { width: 100%; margin: 0 0 2rem; }
+  /* process-pivot is in-column on mobile, no override needed */
 
   /* ⑤ Tool */
   .tool-intro { padding: 2rem 1.2rem 1.5rem; }
@@ -1268,7 +1361,8 @@ footer {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
-  .reflection-learn-item:nth-child(2) { margin-top: 0; }
+  /* reset staircase offsets on mobile */
+  .rl-1, .rl-2 { margin-top: 0; }
   .reflection-next { padding: 0.5rem 1.2rem 2.5rem; }
 
   .section-header { padding: 0.9rem 1.2rem; }
